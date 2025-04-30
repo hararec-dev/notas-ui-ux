@@ -5,12 +5,15 @@
 - [Notas UI](./assets/ui/01-ui.md)
 - [Notas UX](./assets/ux/01-ux.md)
 
+![website](./assets/Captura%20de%20pantalla%20(603).png)
+
 
 ## Enfoque Pixel Perfect
 ## Keyboard Shortcuts Figma
 En el plan gratuito se puede tener varios equipos, pero un solo proyecto (dentro de cualquier equipo) con 3 archivos de figma y 3 archivos de figjam.
 La parte del centro se llama canvas, la parte derecha es el panel de propiedades (tiene frames para dispositivos especificos y personalizados)
 
+#### Archivos .fig
 - Mostrartodos los atajos: `Ctrl+Shift+?`
 - Crear rectángulo: `r`
 - Crear linea: `l`
@@ -53,7 +56,7 @@ La parte del centro se llama canvas, la parte derecha es el panel de propiedades
 
 <hr/>
 
-# Proceso de Creación 
+# Proceso de Creación Design System 
 
 ### 1) Styles 
 Se conforma de tipografías, colores, sobras-elevaciones, estados-variantes, grid-layouts-breakpoints. Se crean dando click en los 4 puntos que forman un cuadrado en el panel de propiedades.
@@ -98,4 +101,31 @@ Como diseñador UX de tiempo completo es súper importante que mi flujo de traba
 
 Espero le puedas sacar provecho a estos plugin y te sirva al menos 1 de ellos. Pero no te quedes solamente con estos, sentite libre de explorar y encontrar todos los que te gusten y creas necesarios. No me agradezcas a mí por dártelos a conocer, sino a los creadores y a la gran comunidad de Figma que nos da excelentes herramientas y generalmente a cambio de nada.
 
-Un abrazo enorme y nos vemos en el próximo video.
+
+## Portfolios UI/UX
+- https://www.cassie.codes/
+- https://jhey.dev/
+- https://lynnandtonic.com/
+- https://www.jason.af/
+- https://olaolu.dev/
+- https://mxb.dev/
+- https://tobiasahlin.com/
+- https://keegan.codes/
+- https://caferati.me/
+- https://brittanychiang.com/
+- https://mattfarley.ca/
+- https://www.rahularora.dev/
+- https://alvarotrigo.com/
+
+
+## Las 12 Leyes del diseño UI/UX
+
+1) Pregnancia de Gestalt (Ley de Präganz)
+![ley 1](./assets/Captura%20de%20pantalla%20(41).png)
+![ley 1](./assets/Captura%20de%20pantalla%20(46)-n.png)
+
+2) Ley de Hick
+![ley 2](./assets/Captura%20de%20pantalla%20(43).png)
+![ley 2](./assets/Captura%20de%20pantalla%20(45).png)
+
+3) Ley de Tesler
